@@ -7,7 +7,7 @@ def cosine(a,b):
     sum_sqr_b=0
     dot_product=0
     for x,y in zip(a,b):
-        dot_produt+=x*y
+        dot_product+=x*y
         sum_sqr_a+=x*x
         sum_sqr_b+=y*y
     result=dot_product/((sum_sqr_a**0.5)*(sum_sqr_b**0.5))
