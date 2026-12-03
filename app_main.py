@@ -1,2 +1,3 @@
 import my_tool
-my_tool.say_hello('nini')
+
+my_tool.say_hello("nini")
