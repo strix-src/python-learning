@@ -7,10 +7,10 @@ def make_prompt(system_prompt, *user_inputs, **configs):
 
 
 result = make_prompt(
-        "You are a strict AI agent.",
-        "What is overfitting?",
-        "What is RedisP",
-         temperature=0.7, 
-         model="gpt-4"
-         )
+    "You are a strict AI agent.",
+    "What is overfitting?",
+    "What is RedisP",
+    temperature=0.7,
+    model="gpt-4",
+)
 print(result)
